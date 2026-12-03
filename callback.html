@@ -1,0 +1,7 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Lemare Uploader - Authorization</title></head>
+<body style="font-family:sans-serif;max-width:640px;margin:40px auto;padding:0 16px;line-height:1.6">
+<h1>Authorization received</h1>
+<p>This page only shows, in your own browser, the code returned by the sign-in. Nothing is stored or sent anywhere. Copy the value below into the local tool, then close this tab.</p>
+<pre id="out" style="white-space:pre-wrap;word-break:break-all;background:#f4f4f4;padding:12px"></pre>
+<script>document.getElementById('out').textContent = location.search ? location.search.slice(1) : '(no parameters)';</script>
+</body></html>
